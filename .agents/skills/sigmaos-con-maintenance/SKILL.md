@@ -1,6 +1,6 @@
 ---
 name: sigmaos-con-maintenance
-description: Maintain SigmaOS-con (sigmaos): Maintain SigmaOS-con implementation, tests, security, and SigmaOS fleet parity.
+description: "Maintain SigmaOS-con (sigmaos): Maintain SigmaOS-con implementation, tests, security, and SigmaOS fleet parity."
 ---
 
 # SigmaOS-con Maintenance & Parity Skill

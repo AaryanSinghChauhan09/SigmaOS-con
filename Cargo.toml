@@ -3,7 +3,7 @@ name = "sigmaos-con"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS component: SigmaOS-con"
+description = "Console application framework for SigmaOS"
 [[bin]]
 name = "sigmaos-con"
 path = "src/main.rs"

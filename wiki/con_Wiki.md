@@ -1,6 +1,6 @@
 # SigmaOS-con Component Wiki
 
-SigmaOS SigmaOS-con component
+Console application framework for SigmaOS
 
 ## Overview
 

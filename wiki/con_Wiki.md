@@ -6,7 +6,7 @@ Console application framework for SigmaOS
 
 SigmaOS-con is a SigmaOS component. **Kind:** component · **Category:** sigmaos
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-con`
 
 **Depends on:** (none)
 

@@ -1,5 +1,5 @@
 [component]
-name = "sigmaos-con"
+name = "SigmaOS-con"
 description = "Console application framework for SigmaOS"
 id = "sigmaos-con"
 kind = "component"
